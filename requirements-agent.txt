@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+pypdf
+reportlab
+pillow
+cairosvg
+ezdxf
+matplotlib
